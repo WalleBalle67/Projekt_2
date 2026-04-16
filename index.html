@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt 2 - Webbens historia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#hem" class="nav-link">Hem</a></li>
+                <li><a href="#historia" class="nav-link">Historia</a></li>
+                <li><a href="#grunderna" class="nav-link">Grunderna</a></li>
+                <li><a href="#tillganglighet" class="nav-link">Tillgänglighet</a></li>
+                <li><a href="#dom" class="nav-link">DOM & Funktion</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hem" class="page-section" style="text-align: center;">
+        <h1>Välkommen till Projekt 2</h1>
+        <p>I detta projekt utforskar vi HTMLs historia, tillgänglighet på webben, de viktigaste byggelementen och hur Document Object Model (DOM) fungerar.</p>
+        <br>
+        <a href="#historia" class="cta-button">Lär dig om webbens historia</a>
+    </section>
+
+    <section id="historia" class="page-section">
+        <img src="exempel (1).jpg" alt="Exempelbild för historia" class="hero-image">
+        <h1>HTMLs och Internets Historia</h1>
+        
+        <h2>Varifrån kommer Internet?</h2>
+        <p>Internet har sina rötter i militära projekt, som t.ex. ARPANET, vilket utvecklades under 1960-talet av det amerikanska försvaret. Syftet var att skapa ett robust kommunikationssystem som kunde fungera även om delar av nätverket gick ner, vilket lade grunden för det moderna internet.</p>
+
+        <h2>HTMLs födelse</h2>
+        <p>Webben föddes i början av 1990-talet när Tim Berners-Lee, en brittisk ingenjör, utvecklade <a href="https://sv.wikipedia.org/wiki/World_Wide_Web" target="_blank" class="inline-link">World Wide Web (WWW)</a>. Han arbetade på CERN, där han ville skapa ett sätt för forskare att enkelt dela och få tillgång till information över internet.</p>
+
+        <h2>Standardisering (W3C och HTML5)</h2>
+        <p>W3C (World Wide Web Consortium) grundades 1994 och tog över ansvaret för att utveckla och standardisera webben. År 2014 lanserades HTML5 officiellt, vilket gjorde det möjligt för utvecklare att skapa mer avancerade webbapplikationer utan externa plugins.</p>
+    </section>
+
+    <section id="grunderna" class="page-section layout-aside">
+        <aside>
+            <h3>Sidmeny (Grunderna)</h3>
+            <ul>
+                <li><a href="#meta" class="inline-link">Meta-element</a></li>
+                <li><a href="#semantik" class="inline-link">Semantiska element</a></li>
+                <li><a href="#text" class="inline-link">Text & Rubriker</a></li>
+            </ul>
+        </aside>
+
+        <div class="content">
+            <h1>Element & Egenskaper</h1>
+            <p>Här är en översikt av de vanligaste elementen i HTML.</p>
+
+            <h2 id="meta">Meta-element</h2>
+            <ul>
+                <li><strong>&lt;!DOCTYPE&gt;</strong> - Specificerar vilken version av HTML som används.</li>
+                <li><strong>&lt;html&gt;</strong> - Rotelementet i ett HTML-dokument.</li>
+                <li><strong>&lt;head&gt;</strong> - En behållare för metadata om dokumentet.</li>
+            </ul>
+
+            <h2 id="semantik">Semantiska element</h2>
+            <ul>
+                <li><strong>&lt;main&gt;</strong> - Representerar huvudinnehållet. Det skall endast finnas ett på varje sida.</li>
+                <li><strong>&lt;header&gt;</strong> - Innehåller introducerande innehåll och navigation.</li>
+                <li><strong>&lt;footer&gt;</strong> - Innehåller information om skaparen eller kontaktuppgifter.</li>
+            </ul>
+
+            <h2 id="text">Text & Rubriker</h2>
+            <ul>
+                <li><strong>&lt;p&gt;</strong> - Representerar ett stycke text.</li>
+                <li><strong>&lt;h1&gt; till &lt;h6&gt;</strong> - Definierar olika nivåer av rubriker.</li>
+                <li><strong>&lt;a&gt;</strong> - Skapar hyperlänkar till andra webbsidor eller resurser.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="tillganglighet" class="page-section">
+        <h1>Tillgänglighet på webben</h1>
+        <p>Genom att implementera dessa aspekter av tillgänglighet kan vi skapa en mer inkluderande och användarvänlig webbupplevelse för alla.</p>
+
+        <h2>Skip-Links</h2>
+        <p>Skip-links ger användare möjlighet att hoppa över navigeringslänkar och direkt gå till huvudinnehållet. Detta sparar tid för personer som använder skärmläsare eller tangentbord.</p>
+
+        <h2>Tangentbordsnavigering</h2>
+        <p>Det är viktigt att hela webbplatsen är navigeringsbar med tangentbordet, utan att en mus behövs. Detta hjälper användare med motoriska begränsningar.</p>
+
+        <a href="https://www.w3.org/WAI/" target="_blank" class="cta-button" style="margin-top: 1rem;">Läs mer hos WAI</a>
+    </section>
+
+    <section id="dom" class="page-section">
+        <img src="exempel (3).jpg" alt="Exempel på webbutveckling" class="hero-image">
+        <h1>Hur fungerar det?</h1>
+        
+        <h2>Klient och Server</h2>
+        <p>Webben bygger på kommunikation mellan en <strong class="inline-link">klient</strong> (som din webbläsare: Chrome, Safari) och en <strong class="inline-link">server</strong> (datorer som hanterar webbsidan och data).</p>
+
+        <h2>Vad är DOM?</h2>
+        <p>När klienten hämtar ner en HTML-fil återskapar den en <strong>DOM (Document Object Model)</strong>. Detta är en trädstruktur som webbläsaren bygger upp efter att den fått svar från servern, och den talar om vilka resurser servern ska skicka, till exempel bilder eller typsnitt.</p>
+    </section>
+
+    <section id="kontakt" class="page-section" style="max-width: 600px;">
+        <h1>Kontakta mig</h1>
+        <p>Använd formuläret nedan för att skicka ett meddelande angående projektet.</p>
+
+        <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem;">
+            <label for="name">Namn:</label>
+            <input type="text" id="name" name="name" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+
+            <label for="email">E-post:</label>
+            <input type="email" id="email" name="email" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+
+            <label for="message">Meddelande:</label>
+            <textarea id="message" name="message" rows="5" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+
+            <button type="submit" class="cta-button" style="align-self: flex-start;">Skicka meddelande</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Projekt 2. Skapad för inlämning. <a href="#kontakt" class="footer-link">Kontakta skaparen</a></p>
+    </footer>
+</body>
+</html>
